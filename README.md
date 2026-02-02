@@ -28,3 +28,9 @@ See [CONTRIBUTING](CONTRIBUTING.md#security-issue-notifications) for more inform
 ## License
 
 This project is licensed under the Apache-2.0 License.
+
+---
+
+**Last Updated:** February 2nd, 2026
+
+**Maintainer:** liumofei
