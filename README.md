@@ -17,6 +17,10 @@ Monorepo
     - [server-interface/](runtimes/server-interface) - server type definition to create language servers
 - [types/](types) - type definitions for the runtimes
 
+## Maintainer
+
+- liumofei@amazon.com
+
 ## Contributing
 
 - [How to contribute](CONTRIBUTING.md#contributing)
