@@ -25,6 +25,10 @@ Monorepo
 
 See [CONTRIBUTING](CONTRIBUTING.md#security-issue-notifications) for more information.
 
+## Last Updated
+
+04/06/2026
+
 ## License
 
 This project is licensed under the Apache-2.0 License.
